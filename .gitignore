@@ -1,0 +1,34 @@
+# --- System and Environment Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env
+.DS_Store
+
+# --- IDE and Editor Settings ---
+.vscode/
+.cursor/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Data Files (too large for git) ---
+# Note: This ignores all files in data/, including .txt sensor files
+data/
+data/raw/
+data/processed/
+
+# --- Archives ---
+*.zip
+
+# --- Project-Specific Ignores ---
+# Temporary diagnostic scripts
+test_plotly_renderer.py
+
+# --- Model Files (optional - uncomment if models are too large) ---
+# models/*.pkl
+# models/*.joblib

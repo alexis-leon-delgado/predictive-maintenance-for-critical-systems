@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+plotly
+streamlit
+ipykernel
+nbformat>=4.2.0
+openpyxl
+joblib
+pytest
